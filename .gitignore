@@ -1,0 +1,29 @@
+# Organizer data and large submission artifacts
+student_resource/
+dataset/
+data/
+*.tsv
+*.zip
+*.parquet
+*.arrow
+*.sqlite
+*.sqlite3
+*.npy
+*.npz
+
+# Local runtime state
+scratch/
+cache/
+checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+
