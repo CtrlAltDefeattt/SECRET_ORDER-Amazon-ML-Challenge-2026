@@ -7,14 +7,13 @@ The system links each Source 1 business to matching records in Sources 2 and 3. 
 ## Repository contents
 
 - `Documentation_template.md` — methodology submitted for code review.
-- `SECRET_ORDER_Methodology.pdf` — readable copy of the methodology.
 - `code/business_entity_resolution/src/` — inference, training, blocking, features, completion, and validation code.
-- `code/business_entity_resolution/models/` — fitted model files used by the final inference route.
+- `MODEL_SETUP.md` — how to add and extract the fitted model bundle.
 - `code/business_entity_resolution/requirements.txt` — pinned Python environment.
 - `code/business_entity_resolution/README.md` — detailed reproduction instructions.
 - `output/README.md` — final artifact hashes and storage note.
 
-The large organizer dataset, candidate TSV, final matching TSV, and submission ZIP are intentionally kept outside Git. The local verified submission archive is `outputs/code_review_2026-10-01/submission_ready/SECRET_ORDER_submission.zip` in the challenge workspace. Its matching file is the one uploaded to the leaderboard. The repository code and included fitted models support regeneration from organizer-provided data; see the detailed README for commands and verification scope.
+The large organizer dataset, candidate TSV, final matching TSV, and submission ZIP are intentionally kept outside Git. The fitted model files and methodology PDF are prepared in a separate 18.3 MB bundle; see `MODEL_SETUP.md` for the one-time upload and extraction step. The local verified submission archive is `outputs/code_review_2026-10-01/submission_ready/SECRET_ORDER_submission.zip` in the challenge workspace. Its matching file is the one uploaded to the leaderboard. See the detailed README for commands and verification scope.
 
 ## Reproduce
 
