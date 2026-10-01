@@ -1,0 +1,15 @@
+{
+  "scope": "Full-test target-completion and candidate-union replay from saved full-test pre-completion model outputs; not a fresh raw-test-to-model rerun",
+  "test_target_rows": 9969589,
+  "test_source1_rows": 1732544,
+  "completion_added_links": 5419,
+  "completion_changed_source1_rows": 5161,
+  "candidate_union_new_pairs": 365,
+  "final_output_sha256": {
+    "matching_results.tsv": "ae5f51cf8ddc35a66688e29704458e894a46f3d5d07f83029a313b42eb65514f",
+    "candidate_pairs.tsv": "5a6caa16809efc32b95cf9946d4782b1f7d3867e678a0dfe322a38e57ee8c8f9"
+  },
+  "both_files_byte_identical_to_submitted_outputs": true,
+  "raw_test_to_model_replay_completed": false
+}
+
