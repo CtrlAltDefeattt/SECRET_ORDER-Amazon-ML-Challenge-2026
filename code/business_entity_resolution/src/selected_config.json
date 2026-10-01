@@ -1,0 +1,17 @@
+{
+  "thresholds": {
+    "generic": 0.63,
+    "India": 0.77,
+    "US": 0.68
+  },
+  "selected_trees": {
+    "generic": 2198,
+    "India": 2114,
+    "US": 1199
+  },
+  "validation_original_macro_f05": 0.9507087133734098,
+  "validation_second_macro_f05": 0.9500378670751816,
+  "validation_original_entities": 2000,
+  "validation_second_entities": 5000
+}
+
